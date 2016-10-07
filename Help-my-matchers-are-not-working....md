@@ -1,4 +1,4 @@
-The Symphony UI seems to be rather liberal with it's injection of spaces and unicode characters into messages.  Let's say you want to write a url shortener:
+The Symphony UI seems to be rather liberal with its injection of spaces and unicode characters into messages.  Let's say you want to write a url shortener:
 
 ```
 module.exports = (robot) ->
